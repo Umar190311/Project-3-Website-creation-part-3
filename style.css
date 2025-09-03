@@ -1,0 +1,17 @@
+body {
+    background-color: #111;
+    font-family: 'Roboto Slab', serif;
+}
+
+.media_link {
+    background-color: #222;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.media_link:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
